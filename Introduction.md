@@ -3,10 +3,10 @@ Group Name: Eng Hup (P1-8)
 We are a group of SIT students aiming to provide a solution to improve employee's work-life balance. Our aim is to improve work-life balance for employees by having an interactive and visual way for staff and managers to view the status of the employees in the company.
 
 The group consists of:
-Alford (Team Lead, Full-Stack Developer)
-Afif (Tech Lead)
-Jun Jie (Back-End Developer, QA Engineer)
-Shane (Front-End Developer, UI/UX Designer)  
+* Alford (Team Lead, Full-Stack Developer)
+* Afif (Tech Lead)
+* Jun Jie (Back-End Developer, QA Engineer)
+* Shane (Front-End Developer, UI/UX Designer)  
 
 Our approach is to create a web application for staff and managers that allows the staff to declare their work hours for the week in advance and managers to visualize manpower availabilities. The benefits of this include an easier method to manage employee workload with the aim in mind for all the employees to have an equal workload distribution for better work-life balance.
 
